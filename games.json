@@ -1,0 +1,92 @@
+{
+ "_about": "손맛 햅틱 게임 목록. 앱이 처음 읽는 파일: 게임마다 레포 주소와 버전. 새 게임 = 한 줄 추가(PR).",
+ "schema": 1,
+ "games": [
+  {
+   "id": "asylum",
+   "name": "Batman: Arkham Asylum GOTY",
+   "name_ko": "배트맨: 아캄 어사일럼",
+   "exe": "ShippingPC-BmGame.exe",
+   "engine": "ue3",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-asylum",
+   "version": "0.1.0",
+   "commit": "73344f11642612eeae12fbac585da2f291d79c7d"
+  },
+  {
+   "id": "dino",
+   "name": "Cadillacs and Dinosaurs",
+   "name_ko": "캐딜락 & 다이노소어",
+   "exe": "mame.exe",
+   "engine": "mame",
+   "roms": [
+    "dino"
+   ],
+   "repo": "https://github.com/sonmathaptics/sonmat-game-dino",
+   "version": "0.1.0",
+   "commit": "2f34e1decbbe6b530bce30b9df0bff9eb85d2509"
+  },
+  {
+   "id": "ffight",
+   "name": "Final Fight",
+   "name_ko": "파이널 파이트",
+   "exe": "mame.exe",
+   "engine": "mame",
+   "roms": [
+    "ffight"
+   ],
+   "repo": "https://github.com/sonmathaptics/sonmat-game-ffight",
+   "version": "0.1.0",
+   "commit": "615f93ba93378c719a1a44bd68b1439db4c6f28d"
+  },
+  {
+   "id": "liesofp",
+   "name": "Lies of P",
+   "name_ko": "P의 거짓",
+   "exe": "LOP-Win64-Shipping.exe",
+   "engine": "ue4",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-liesofp",
+   "version": "0.1.1",
+   "commit": "16b5eabaf8359bb3dddc9cef62322edb2fe03ce1"
+  },
+  {
+   "id": "nier",
+   "name": "NieR:Automata",
+   "name_ko": "니어 오토마타",
+   "exe": "NieRAutomata.exe",
+   "engine": "wwise",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-nier",
+   "version": "0.1.1",
+   "commit": "fc743ca6a13469b9af5e113b6c5c08dcc487971c"
+  },
+  {
+   "id": "sekiro",
+   "name": "Sekiro: Shadows Die Twice",
+   "name_ko": "세키로",
+   "exe": "sekiro.exe",
+   "engine": "ue4",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-sekiro",
+   "version": "0.1.0",
+   "commit": "15286a45ac3004bcb1147197260f9531bda64e4b"
+  },
+  {
+   "id": "wukong",
+   "name": "Black Myth: Wukong",
+   "name_ko": "검은신화 오공",
+   "exe": "b1-Win64-Shipping.exe",
+   "engine": "wwise",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-wukong",
+   "version": "0.1.3",
+   "commit": "788e964b436fdeb9a7266c69439b31cb1947b0b5"
+  },
+  {
+   "id": "pbz",
+   "name": "Phantom Blade Zero",
+   "name_ko": "팬텀 블레이드 제로",
+   "exe": "PBZ.exe",
+   "engine": "wwise",
+   "repo": "https://github.com/sonmathaptics/sonmat-game-pbz",
+   "version": "0.1.1",
+   "commit": "77c0a1d60956a78f7371847bbda395c009a7a25c"
+  }
+ ]
+}

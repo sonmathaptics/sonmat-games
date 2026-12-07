@@ -1,0 +1,102 @@
+{
+ "_about": "손맛 햅틱 부품 목록: 우리가 빌드하는 도구(로더·훅 DLL·crilayla·유니티 플러그인). 도구마다 레포 하나, 릴리스 zip 주소와 sha256. 앱이 게임에 필요할 때 받는다(sonmat tools/partfetch.py). 새 엔진 = 새 레포 + 한 줄. mame = 오락실 게임에 쓰는 MAME 공식 릴리스(남의 것이라 우리가 다시 올리지 않고, 앱이 MAME 깃허브에서 직접 받아 해시가 맞을 때만 files 만 푼다. 판을 올릴 땐 이 줄만).",
+ "schema": 1,
+ "parts": {
+  "loader": {
+   "repo": "https://github.com/sonmathaptics/sonmat-loader",
+   "version": "1.2.1",
+   "url": "https://github.com/sonmathaptics/sonmat-loader/releases/download/v1.2.1/sonmat-loader-1.2.1.zip",
+   "sha256": "f8145a2cc9027f60118afb666f349a1bde9ac28c20a9bba264589ba5629a00f7",
+   "files": [
+    "dshaptics_loader.dll",
+    "dshaptics_loader_dinput8.dll",
+    "dshaptics_loader_x86.dll",
+    "sonmat_rumble.dll",
+    "sonmat_rumble_x86.dll"
+   ]
+  },
+  "hook-wwise": {
+   "repo": "https://github.com/sonmathaptics/sonmat-hook-wwise",
+   "version": "1.2.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-wwise/releases/download/v1.2.0/sonmat-hook-wwise-1.2.0.zip",
+   "sha256": "ac8909606140b28a3531d2aae5bad62195dd02fefe4bcf8f804ed44f09896bae",
+   "files": [
+    "dshaptics_wwise.dll"
+   ]
+  },
+  "hook-wwise-wide": {
+   "repo": "https://github.com/sonmathaptics/sonmat-hook-wwise-wide",
+   "version": "1.2.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-wwise-wide/releases/download/v1.2.0/sonmat-hook-wwise-wide-1.2.0.zip",
+   "sha256": "a7f29733f2990232d8372ad1ef97a09419a6f9afa7533df77659080dbc0c924e",
+   "files": [
+    "dshaptics_wwise_wide.dll"
+   ]
+  },
+  "hook-ue4": {
+   "repo": "https://github.com/sonmathaptics/sonmat-hook-ue4",
+   "version": "1.1.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-ue4/releases/download/v1.1.0/sonmat-hook-ue4-1.1.0.zip",
+   "sha256": "d5763854ec01b5565e85af7444edb2b23da43c67bce80950e10a33ebdc0573a7",
+   "files": [
+    "dshaptics_ue4.dll"
+   ]
+  },
+  "hook-fmodex": {
+   "repo": "https://github.com/sonmathaptics/sonmat-hook-fmodex",
+   "version": "1.1.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-fmodex/releases/download/v1.1.0/sonmat-hook-fmodex-1.1.0.zip",
+   "sha256": "0647835b31f75d1cecdfa051577b6aeb0ba90285b0b8559fd493b664d02f922c",
+   "files": [
+    "dshaptics_fmodex.dll"
+   ]
+  },
+  "hook-ue3": {
+   "repo": "https://github.com/sonmathaptics/sonmat-hook-ue3",
+   "version": "1.1.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-ue3/releases/download/v1.1.0/sonmat-hook-ue3-1.1.0.zip",
+   "sha256": "8552addb16fa78b2a34684c4081a8da46a271738a1ab90b1e80529b29d06b531",
+   "files": [
+    "dshaptics_ue3_x86.dll"
+   ]
+  },
+  "crilayla": {
+   "repo": "https://github.com/sonmathaptics/sonmat-crilayla",
+   "version": "1.0.0",
+   "url": "https://github.com/sonmathaptics/sonmat-crilayla/releases/download/v1.0.0/sonmat-crilayla-1.0.0.zip",
+   "sha256": "db4173a16acfa35289ba3b1a9b59a71c77733188f00778c6913cc2963763d2b5",
+   "files": [
+    "crilayla.dll"
+   ]
+  },
+  "lzo1x": {
+   "repo": "https://github.com/sonmathaptics/sonmat-lzo1x",
+   "version": "1.0.0",
+   "url": "https://github.com/sonmathaptics/sonmat-lzo1x/releases/download/v1.0.0/sonmat-lzo1x-1.0.0.zip",
+   "sha256": "435358b6e933d6473d9931be458935458e6763423d04d8e7d0db96e66235a0b2",
+   "files": [
+    "lzo1x.dll"
+   ]
+  },
+  "unity": {
+   "repo": "https://github.com/sonmathaptics/sonmat-unity",
+   "version": "1.2.0",
+   "url": "https://github.com/sonmathaptics/sonmat-unity/releases/download/v1.2.0/sonmat-unity-1.2.0.zip",
+   "sha256": "a22dbcc47a41767455f6f133f995053fe337095e76e7eb08dcf5d4eb12cb4d0e",
+   "files": [
+    "SonmatUnity.dll"
+   ]
+  }
+ },
+ "mame": {
+  "repo": "https://github.com/mamedev/mame",
+  "version": "0.289",
+  "url": "https://github.com/mamedev/mame/releases/download/mame0289/mame0289b_x64.exe",
+  "sha256": "a1aa7912168c9d1b05e611906bc21b8b9be3935822aead36d12a1da363150b7d",
+  "files": [
+   "mame.exe",
+   "plugins",
+   "COPYING"
+  ]
+ }
+}
