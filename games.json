@@ -9,8 +9,8 @@
    "exe": "ShippingPC-BmGame.exe",
    "engine": "ue3",
    "repo": "https://github.com/sonmathaptics/sonmat-game-asylum",
-   "version": "0.1.0",
-   "commit": "73344f11642612eeae12fbac585da2f291d79c7d"
+   "version": "0.1.1",
+   "commit": "75c2c4efd75562955300d917b5d5dfa233b85da7"
   },
   {
    "id": "dino",
@@ -22,8 +22,8 @@
     "dino"
    ],
    "repo": "https://github.com/sonmathaptics/sonmat-game-dino",
-   "version": "0.1.0",
-   "commit": "2f34e1decbbe6b530bce30b9df0bff9eb85d2509"
+   "version": "0.1.1",
+   "commit": "9f968bc7a20d49ddce043c6807c1665e2d987e02"
   },
   {
    "id": "ffight",
@@ -35,8 +35,8 @@
     "ffight"
    ],
    "repo": "https://github.com/sonmathaptics/sonmat-game-ffight",
-   "version": "0.1.0",
-   "commit": "615f93ba93378c719a1a44bd68b1439db4c6f28d"
+   "version": "0.1.1",
+   "commit": "1c076bb5a999889fbefe1306fa138b019bc2b646"
   },
   {
    "id": "liesofp",
@@ -45,8 +45,8 @@
    "exe": "LOP-Win64-Shipping.exe",
    "engine": "ue4",
    "repo": "https://github.com/sonmathaptics/sonmat-game-liesofp",
-   "version": "0.1.1",
-   "commit": "16b5eabaf8359bb3dddc9cef62322edb2fe03ce1"
+   "version": "0.1.2",
+   "commit": "92d92a869551475e148d5f88a9c423d16229487b"
   },
   {
    "id": "nier",
@@ -55,8 +55,8 @@
    "exe": "NieRAutomata.exe",
    "engine": "wwise",
    "repo": "https://github.com/sonmathaptics/sonmat-game-nier",
-   "version": "0.1.1",
-   "commit": "fc743ca6a13469b9af5e113b6c5c08dcc487971c"
+   "version": "0.1.2",
+   "commit": "62e5eae964fdf4e761dc9626542b78e79d6990e5"
   },
   {
    "id": "sekiro",
@@ -65,8 +65,8 @@
    "exe": "sekiro.exe",
    "engine": "ue4",
    "repo": "https://github.com/sonmathaptics/sonmat-game-sekiro",
-   "version": "0.1.0",
-   "commit": "15286a45ac3004bcb1147197260f9531bda64e4b"
+   "version": "0.1.1",
+   "commit": "4ff0d5589e50119725a6f6f56efbb2e5c0b9b56f"
   },
   {
    "id": "wukong",
@@ -75,8 +75,8 @@
    "exe": "b1-Win64-Shipping.exe",
    "engine": "wwise",
    "repo": "https://github.com/sonmathaptics/sonmat-game-wukong",
-   "version": "0.1.3",
-   "commit": "788e964b436fdeb9a7266c69439b31cb1947b0b5"
+   "version": "0.1.4",
+   "commit": "b45f163ab20fd2d82faa12352fcec971c3995df9"
   },
   {
    "id": "pbz",
@@ -85,8 +85,8 @@
    "exe": "PBZ.exe",
    "engine": "wwise",
    "repo": "https://github.com/sonmathaptics/sonmat-game-pbz",
-   "version": "0.1.1",
-   "commit": "77c0a1d60956a78f7371847bbda395c009a7a25c"
+   "version": "0.1.2",
+   "commit": "d88956c545633d603f80da9dd52aae455916b504"
   }
  ]
 }
