@@ -35,9 +35,9 @@
   },
   "hook-ue4": {
    "repo": "https://github.com/sonmathaptics/sonmat-hook-ue4",
-   "version": "1.1.0",
-   "url": "https://github.com/sonmathaptics/sonmat-hook-ue4/releases/download/v1.1.0/sonmat-hook-ue4-1.1.0.zip",
-   "sha256": "d5763854ec01b5565e85af7444edb2b23da43c67bce80950e10a33ebdc0573a7",
+   "version": "1.2.0",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-ue4/releases/download/v1.2.0/sonmat-hook-ue4-1.2.0.zip",
+   "sha256": "2ed90049a05d71a9ea39d7a01788f380f9bba62224eaa41799b76ed3a7debf30",
    "files": [
     "dshaptics_ue4.dll"
    ]
