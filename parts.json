@@ -17,9 +17,9 @@
   },
   "hook-wwise": {
    "repo": "https://github.com/sonmathaptics/sonmat-hook-wwise",
-   "version": "1.2.0",
-   "url": "https://github.com/sonmathaptics/sonmat-hook-wwise/releases/download/v1.2.0/sonmat-hook-wwise-1.2.0.zip",
-   "sha256": "ac8909606140b28a3531d2aae5bad62195dd02fefe4bcf8f804ed44f09896bae",
+   "version": "1.3.1",
+   "url": "https://github.com/sonmathaptics/sonmat-hook-wwise/releases/download/v1.3.1/sonmat-hook-wwise-1.3.1.zip",
+   "sha256": "fc18ef2a7e19f74dbaa9735b6724f055ee0e227ba92b112b41e1de3de9b47796",
    "files": [
     "dshaptics_wwise.dll"
    ]

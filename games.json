@@ -75,8 +75,8 @@
    "exe": "b1-Win64-Shipping.exe",
    "engine": "wwise",
    "repo": "https://github.com/sonmathaptics/sonmat-game-wukong",
-   "version": "0.1.4",
-   "commit": "b45f163ab20fd2d82faa12352fcec971c3995df9"
+   "version": "0.1.5",
+   "commit": "a155bffb6aae467c848af5ef5635606f21ec0662"
   },
   {
    "id": "pbz",
@@ -85,8 +85,8 @@
    "exe": "PBZ.exe",
    "engine": "wwise",
    "repo": "https://github.com/sonmathaptics/sonmat-game-pbz",
-   "version": "0.1.2",
-   "commit": "d88956c545633d603f80da9dd52aae455916b504"
+   "version": "0.1.3",
+   "commit": "76aba46981c7af54fb32237ebdf9fc920cc11e07"
   }
  ]
 }
