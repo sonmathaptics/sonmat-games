@@ -45,8 +45,8 @@
    "exe": "LOP-Win64-Shipping.exe",
    "engine": "ue4",
    "repo": "https://github.com/sonmathaptics/sonmat-game-liesofp",
-   "version": "0.1.4",
-   "commit": "13a23a85c45b261382bd87b04dfe5cb85679c60f"
+   "version": "0.1.5",
+   "commit": "7312f7d6f9eeb47507f181b61cc2cdba3939d688"
   },
   {
    "id": "nier",
